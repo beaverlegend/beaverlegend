@@ -68,8 +68,6 @@ I'm **Kerry Li** — I write the C++ behind Worlds-level VEX robots for teams **
 
 ![Kerry Li's GitHub profile summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=beaverlegend&theme=tokyonight)
 
-![Kerry Li's contribution activity graph](https://github-readme-activity-graph.vercel.app/graph?username=beaverlegend&theme=tokyo-night&hide_border=true&area=true)
-
 ![Kerry Li's contribution streak](https://streak-stats.demolab.com?user=beaverlegend&theme=tokyonight&hide_border=true)
 
 </div>
