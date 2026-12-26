@@ -81,10 +81,7 @@ I'm interested in co-op roles in finance, data analysis, and software. You can f
 
 <div align="center">
 
-![Kerry Li's GitHub stats](https://github-readme-stats.vercel.app/api?username=beaverlegend&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
-![Kerry Li's most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=beaverlegend&layout=compact&theme=tokyonight&hide_border=true)
-
-![Kerry Li's contribution streak](https://streak-stats.demolab.com?user=beaverlegend&theme=tokyonight&hide_border=true)
+![Kerry Li's GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=beaverlegend&theme=tokyonight) ![Kerry Li's languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=beaverlegend&theme=tokyonight)
 
 </div>
 
