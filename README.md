@@ -1,6 +1,6 @@
 <div align="center">
 
-![Kerry Li, math student at the University of Waterloo](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=KERRY%20LI&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Math%20at%20Waterloo%20%C2%B7%20Finance%20%C2%B7%20Data%20%C2%B7%20Robotics&descAlignY=60&descSize=20)
+![Kerry Li, Financial Analysis and Risk Management student at the University of Waterloo](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=KERRY%20LI&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Financial%20Analysis%20and%20Risk%20Management%20at%20Waterloo%20%C2%B7%20Finance%20%C2%B7%20Data%20%C2%B7%20Robotics&descAlignY=60&descSize=20)
 
 ![Studying Financial Analysis and Risk Management at Waterloo. VEX Worlds team captain and lead programmer. Python, computer vision, and quant projects.](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=900&color=2F81F7&center=true&vCenter=true&width=720&lines=Financial+Analysis+and+Risk+Management+at+Waterloo;VEX+Worlds+team+captain+and+lead+programmer;Python%2C+computer+vision%2C+and+quant+projects)
 
